@@ -1,0 +1,10 @@
+hermes-agent
+windows-11-aesthetic
+systematic-debugging
+github-pr-workflow
+requesting-code-review
+test-driven-development
+plan
+simplify-code
+codebase-inspection
+auto-model-router

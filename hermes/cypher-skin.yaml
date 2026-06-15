@@ -1,0 +1,88 @@
+# Cypher Skin — Violeta Elétrico
+name: cypher
+description: "Cypher — Violeta elétrico, dark, precision-engineered"
+
+colors:
+  banner_border: "#8B5CF6"
+  banner_title: "#A78BFA"
+  banner_accent: "#8B5CF6"
+  banner_dim: "#4C3A6E"
+  banner_text: "#D4C5F0"
+  ui_accent: "#8B5CF6"
+  ui_label: "#A78BFA"
+  ui_ok: "#34D399"
+  ui_error: "#F87171"
+  ui_warn: "#FBBF24"
+  prompt: "#D4C5F0"
+  input_rule: "#8B5CF6"
+  response_border: "#8B5CF6"
+  status_bar_bg: "#0A0810"
+  status_bar_text: "#B8A9D4"
+  status_bar_strong: "#A78BFA"
+  status_bar_dim: "#4C3A6E"
+  status_bar_good: "#34D399"
+  status_bar_warn: "#FBBF24"
+  status_bar_bad: "#F59E0B"
+  status_bar_critical: "#EF4444"
+  session_label: "#A78BFA"
+  session_border: "#4C3A6E"
+  voice_status_bg: "#0A0810"
+  completion_menu_bg: "#0D0B14"
+  completion_menu_current_bg: "#1A1530"
+  completion_menu_meta_bg: "#0D0B14"
+  completion_menu_meta_current_bg: "#1A1530"
+  selection_bg: "#2D2450"
+
+spinner:
+  waiting_faces:
+    - "(⚷)"
+    - "(◆)"
+  thinking_faces:
+    - "(◈⌁)"
+  thinking_verbs:
+    - "decrypting"
+    - "analyzing"
+    - "scanning"
+
+branding:
+  agent_name: "Cypher Agent"
+  welcome: "Cypher online. Precision-engineered for cybersecurity and engineering. /help for commands."
+  goodbye: "Cypher offline."
+  response_label: " ◆ Cypher "
+  prompt_symbol: "◆"
+  help_header: "◆ Available Commands"
+
+tool_emojis:
+  terminal: "◆"
+  file: "⬡"
+  web_search: "⊹"
+  delegation: "◇"
+  memory: "◈"
+  execute_code: "⚡"
+
+tool_prefix: "┊"
+
+banner_logo: |
+  [bold #8B5CF6] █████╗██╗   ██╗██████╗ ██╗  ██╗███████╗██████╗       █████╗  ██████╗ ███████╗███╗   ██╗████████╗[/]
+  [bold #8B5CF6]██╔════╝╚██╗ ██╔╝██╔══██╗██║  ██║██╔════╝██╔══██╗      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝[/]
+  [bold #8B5CF6]██║      ╚████╔╝ ██████╔╝███████║█████╗  ██████╔╝      ███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║   [/]
+  [bold #8B5CF6]██║       ╚██╔╝  ██╔═══╝ ██╔══██║██╔══╝  ██╔══██╗      ██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║   [/]
+  [bold #8B5CF6]╚██████╗   ██║   ██║     ██║  ██║███████╗██║  ██║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║   [/]
+  [bold #8B5CF6] ╚═════╝   ╚═╝   ╚═╝     ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝   [/]
+
+banner_hero: |
+  [#8B5CF6]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⡀⠀⣀⣀⠀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀⠀⠀⢀⣠⣴⣾⣿⣿⣇⠸⣿⣿⠇⣸⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀[/]
+  [#A78BFA]⠀⢀⣠⣴⣶⠿⠋⣩⡿⣿⡿⠻⣿⡇⢠⡄⢸⣿⠟⢿⣿⢿⣍⠙⠿⣶⣦⣄⡀⠀[/]
+  [#A78BFA]⠀⠀⠉⠉⠁⠶⠟⠋⠀⠉⠀⢀⣈⣁⡈⢁⣈⣁⡀⠀⠉⠀⠙⠻⠶⠈⠉⠉⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡿⠛⢁⡈⠛⢿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⣿⣦⣤⣈⠁⢠⣴⣿⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#A78BFA]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠻⢿⣿⣦⡉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#A78BFA]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢷⣦⣈⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣴⠦⠈⠙⠿⣦⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#8B5CF6]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⣤⡈⠁⢤⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#4C3A6E]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠻⠿⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#4C3A6E]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⠑⢶⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#4C3A6E]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠁⢰⡆⠈⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#4C3A6E]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠈⣡⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#4C3A6E]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]

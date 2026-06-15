@@ -1,0 +1,48 @@
+# Cipher Infra — .gitignore
+# No secrets, keys, or machine-specific data in the repo
+
+# Hermes secrets
+.env
+auth.json
+auth.lock
+
+# Session data
+*.db
+*.db-shm
+*.db-wal
+state.db
+sessions/
+logs/
+cache/
+audio_cache/
+image_cache/
+images/
+sandboxes/
+pastes/
+
+# Backups
+*.tar.gz
+*.bak
+*.backup*
+
+# Node
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.log
